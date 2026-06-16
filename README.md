@@ -108,6 +108,5 @@ const giovanni = {
 
 [![footer](https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:7c6af4,100:0d1117&height=100&section=footer)](https://github.com/SEU_USUARIO)
 
-![](https://komarev.com/ghpvc/?username=SEU_USUARIO&color=7c6af4&style=flat-square&label=profile+views)
 
 </div>
